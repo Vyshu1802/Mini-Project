@@ -1,0 +1,34 @@
+# Python Notes
+
+Python is a high-level programming language.
+
+## Variables
+Variables are used to store data.
+
+Example:
+name = "Vyshnavi"
+age = 21
+## Data Types
+Python has different data types:
+- int: Integer numbers
+- float: Decimal numbers
+- str: Text
+- bool: True or False
+
+## Functions
+Functions are reusable blocks of code
+
+Example:
+def greet():
+    print("Hello")
+
+## Loops
+Loops are used to repeat statements.
+
+Python has for loops and while loops.
+
+## Lists
+Lists store multiple values in one variable.
+
+Example:
+fruits = ["apple", "banana", "mango"]
